@@ -1946,8 +1946,6 @@
     "Bir hisseyi ne etkiler?": "What affects a stock?",
     "Bir olay olursa ne olur?": "What happens after an event?",
     "Şu anki durum nasıl etkiler?": "How does the current situation affect it?",
-    "Güncel haberleri de ara (ücretli)": "Also search current news (paid)",
-    "Güncel durum sorusunda Gemini Google aramasıyla son günlerin haberlerini bulur ve sabit olay türlerine çevirir (YZ çıkarımı, kaynak bağlantılı). Ücretli anahtar ister (anahtarlar.env: GEMINI_UCRETLI_API_KEY); aramalar aylık sınıra sayılır. Kapalıyken sadece ölçülen olaylar kullanılır.": "For a current-situation question Gemini finds recent news with Google Search and maps it to fixed event types (AI inference, with source links). Needs a paid key (anahtarlar.env: GEMINI_UCRETLI_API_KEY); searches count toward the monthly cap. When off, only measured events are used.",
     "Hisse kodunu büyük harfle (THYAO) ya da şirketin tam adını yaz. Cevap geçmişteki benzer olaylardan ölçülür: olaydan sonra hedefin yükselme sıklığı olağan günlerle karşılaştırılır. Bu bir tepki ölçümüdür, nedensellik kanıtı ya da yatırım tavsiyesi değildir.": "Write the ticker in capitals (THYAO) or the company's full name. The answer is measured from similar past events: how often the target rose after the event is compared with ordinary days. This is a reaction measure, not proof of causality and not investment advice.",
     "Olay etkisi": "Event effect",
     "Hisse görünümü": "Stock view",
@@ -2037,7 +2035,6 @@
     "Örnek sayısı": "Cases",
     "Haber araması": "News search",
     "İlişki istatistiği sorularında ücretli haber aramasının aylık sınırı": "Monthly cap for the paid news search in relationship statistics questions",
-    "İlişki istatistiği → Soru bölümündeki \"Güncel haberleri de ara\" seçeneği Gemini'nin Google aramasını kullanır (ücretli anahtar). Aramalar aylık sayılır; sınıra gelince arama yapılmaz, sadece ölçülen olaylar gösterilir. Aynı hedef aynı gün ikinci kez aranmaz. Otomatik (zamanlanmış) arama yoktur.": "The \"Also search current news\" option under Relationship statistics → Question uses Gemini's Google Search (paid key). Searches are counted per month; at the cap no search is run and only measured events are shown. The same target is not searched twice on the same day. There are no automatic (scheduled) searches.",
     "Aylık arama sınırı": "Monthly search cap",
     "0 yazarsan haber araması hiç yapılmaz": "Enter 0 to never run a news search",
     "Sınır 0 ile 100000 arasında tam sayı olmalı.": "The cap must be a whole number between 0 and 100000.",
@@ -2267,7 +2264,22 @@
     "1. Strateji fikirlerinde bir aday seçip \"Başka sembollerde test et\"e bas ya da burada kayıtlı bir strateji seç.": "1. In Strategy ideas, pick a candidate and press \"Test on other symbols\", or pick a saved strategy here.",
     "2. Listeleri seç (ör. BIST100, SP100, Emtia) ve \"Çapraz test et\"e bas. Sadece geliştirme dönemi kullanılır.": "2. Pick lists (e.g. BIST100, SP100, Commodities) and press \"Run cross test\". Only the development period is used.",
     "3. Her liste için: al-tut'u kaç sembolde yendi, ortanca fark ve bu oranın şansla çıkma olasılığı. Aynı piyasadaki hisseler birlikte hareket ettiği için sayı \"etkin sembol sayısı\"yla küçültülür.": "3. For each list: on how many symbols it beat buy & hold, the median difference and the probability of that share by chance. Stocks in the same market move together, so the count is shrunk to the \"effective symbol count\".",
-    "Strateji atölyesi: sonuç geçmişi, strateji fikirleri, çapraz test, ilişki istatistiği": "Strategy workshop: result history, strategy ideas, cross test, relationship statistics"
+    "Strateji atölyesi: sonuç geçmişi, strateji fikirleri, çapraz test, ilişki istatistiği": "Strategy workshop: result history, strategy ideas, cross test, relationship statistics",
+    "Güncel haberleri de ara": "Also search current news",
+    "Güncel durum sorusunda ve Zincir kur'da son haberler de kullanılır; bulunan haberler sabit olay türlerine çevrilir (YZ çıkarımı). Kapalıyken sadece ölçülen olaylar kullanılır.": "The current-situation question and Build chain also use recent news; the news found is mapped to fixed event types (AI inference). When off, only measured events are used.",
+    "Haber kaynağı": "News source",
+    "Haber siteleri: CNBC, MarketWatch, Investing.com, Bloomberg HT ve AA'nın RSS başlıkları okunur, Gemini önemli olanları seçer (ücretsiz anahtar yeter; sadece başlık okunur). Google araması: Gemini hedef için Google'da arar (ücretli anahtar ister, anahtarlar.env: GEMINI_UCRETLI_API_KEY; aramalar aylık sınıra sayılır).": "News sites: RSS headlines from CNBC, MarketWatch, Investing.com, Bloomberg HT and AA are read and Gemini picks the important ones (a free key is enough; only headlines are read). Google search: Gemini searches Google for the target (needs a paid key, anahtarlar.env: GEMINI_UCRETLI_API_KEY; searches count toward the monthly cap).",
+    "Haber siteleri (RSS, ücretsiz)": "News sites (RSS, free)",
+    "Google araması (ücretli)": "Google search (paid)",
+    "Başlıklar son 3 saat içinde taranmıştı; o sonuç kullanıldı.": "The headlines were scanned within the last 3 hours; that result was used.",
+    "Okunamayan kaynaklar:": "Unreadable sources:",
+    "Tarama zamanı:": "Scan time:",
+    "Yeniden tara": "Scan again",
+    "Başlıkları şimdi yeniden okur ve tarar; arama sınırına sayılmaz.": "Reads and scans the headlines again now; does not count toward the search cap.",
+    "Genel gündem (RSS)": "General agenda (RSS)",
+    "İlişki istatistiği → Soru bölümündeki \"Güncel haberleri de ara\" seçeneği, kaynak olarak Google araması seçiliyken Gemini'nin Google aramasını kullanır (ücretli anahtar); haber siteleri (RSS) seçiliyken bu sınıra sayılmaz. Aramalar aylık sayılır; sınıra gelince arama yapılmaz, sadece ölçülen olaylar gösterilir. Aynı hedef aynı gün ikinci kez aranmaz. Otomatik (zamanlanmış) arama yoktur.": "The \"Also search current news\" option under Relationship statistics → Question uses Gemini's Google Search (paid key) when Google search is chosen as the source; with news sites (RSS) chosen it does not count toward this cap. Searches are counted per month; at the cap no search is run and only measured events are shown. The same target is not searched twice on the same day. There are no automatic (scheduled) searches.",
+    "Diğer (listede karşılığı yok)": "Other (not in the list)",
+    "Haber satırları YZ çıkarımıdır: Gemini'nin haber sitelerinin RSS başlıklarından seçip olay türüne çevirdiği başlıklar. Sadece başlık okunur, haberin metni okunmaz; çeviri yanlış olabilir. Ölçüm değildir: satırdaki geçmiş etki o olay türünün geçmiş örneklerinden gelir.": "News rows are AI inference: headlines that Gemini picked from the RSS feeds of news sites and mapped to an event type. Only the headline is read, not the article; the mapping can be wrong. They are not measurements: the past effect in a row comes from past cases of that event type."
   },
   "scoped": {
     "#ayarlar-tema": {
@@ -2966,6 +2978,8 @@
     "{}/{} liste test edildi. Her sembol bir deneme olarak kaydedildi.": "{1}/{2} lists tested. Each symbol was logged as a trial.",
     "{}: fikrin bulunduğu {} sembol sayılmadı ({} tanesinde al-tut'u yendi).": "{1}: the {2} symbols where the idea was found were not counted (beat buy & hold on {3}).",
     "{}: sembollerin günlük farkları ortalama {} korelasyonlu; {} sembol yaklaşık {} bağımsız deneme gibi sayıldı.": "{1}: the symbols' daily differences have an average correlation of {2}; {3} symbols were counted as about {4} independent trials.",
-    "Aday {}": "Candidate {1}"
+    "Aday {}": "Candidate {1}",
+    "Haber başlıkları tarandı: {} başlık, {} tanesi önemli bulundu.": "News headlines scanned: {1} headlines, {2} found important.",
+    "Hiçbir haber kaynağı okunamadı ({})": "No news source could be read ({1})"
   }
 }
